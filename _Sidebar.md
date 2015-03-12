@@ -1,1 +1,1 @@
-We encourage you to go through all of these wiki pages in order to get the best experience with Easy Updates Manager.
+We encourage you to go through the entire wiki in order to get the best experience with Easy Updates Manager.
