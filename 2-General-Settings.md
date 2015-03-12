@@ -1,1 +1,11 @@
-General
+The General settings tab in Easy Updates Manager is where you can control and configure WordPress core, theme, and plugin updates. In the General tab you will also find settings to turn off notifications and settings for WordPress automatic updates.
+
+Here is a list of all the settings in the General tab and how you can use the settings.
+* All Updates - This setting quite easily just overrides all other settings and disables everything.
+* WordPress Core Updates - This setting is used to toggle on and off the WordPress core updates.
+* Plugin Updates - This setting is used to disable all plugin updates on your website.
+* Theme Updates - This setting is used to disable all theme updates on your website.
+
+* Major Releases - This setting toggles whether or not you want the major WordPress core versions to automatically update themselves.
+* Minor Releases - This setting toggles whether or not you want the minor WordPress core versions to automatically update themselves.
+* 
