@@ -15,7 +15,7 @@ Just like with plugins, you can select which themes to allow/disallow updates on
 
 However, a best practice when modifying a theme is to create a child-theme.  Please strongly consider this approach when modifying a theme.
 
-== Automatic Updates - Plugins and Themes
+## Automatic Updates - Plugins and Themes
 
 In the <a href="https://github.com/disableupdatespluginproject/Easy-Updates-Manager/wiki/2-General-Settings">General Tab</a> you can configure automatic updates for plugins and themes.
 
