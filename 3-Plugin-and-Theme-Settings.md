@@ -1,0 +1,1 @@
+In the plugin and theme tabs you can basically disable updates for individually plugins or themes. You can do this by pressing the "Disallow Updates" link to disable that plugin or theme updates.

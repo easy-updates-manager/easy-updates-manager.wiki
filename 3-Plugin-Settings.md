@@ -1,1 +1,0 @@
-In the plugin tab you basically can disable and enable plugin updates for individually plugins. You can just press the "Disallow Updates" link and it will disable that plugins updates.
