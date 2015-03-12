@@ -11,3 +11,8 @@ Here is a list of all the settings in the General tab and how you can use the se
 * Development Updates - This setting toggles whether or not you want the bleeding edge version of WordPress to automatically update itself.
 * Plugin Updates - This setting can either automatically update all your plugins, or automatically update any select plugins you want.
 * Theme Updates - This setting can either automatically update all your themes, or automatically update any select themes you want.
+* Translation Updates - This setting can unable automatic updating or translation updates.
+
+* Core Update E-mails - This setting disables the core update e-mails.
+
+* Browser Nag - This setting removes the WordPress browser nag which appears when you are using an older browser.
