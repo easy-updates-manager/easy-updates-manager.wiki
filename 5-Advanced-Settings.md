@@ -1,1 +1,1 @@
-Advanced
+The advanced tab is for all the miscellaneous settings. Here you can select which users you would like to excluded from accessing Easy Updates Manager's settings. You can also reset all the options to default.
