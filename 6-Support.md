@@ -6,7 +6,7 @@ To get the best support we suggest that you follow are guidelines below:
 * for ideas - please post a GitHub issue or if you are up to it a GitHub pull request
 * for other - you can use the WordPress.org plugin support forum
 
-****For every support topic you open, please do the following if applicable.****
+***For every support topic you open, please do the following if applicable.***
 * Give a thorough explanation of your problem.
 * If you think it would help, provide a picture or video of the problem.
 * Give any error codes that have to do with them plugin.
