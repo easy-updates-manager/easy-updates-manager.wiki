@@ -8,4 +8,6 @@ Here is a list of all the settings in the General tab and how you can use the se
 
 * Major Releases - This setting toggles whether or not you want the major WordPress core versions to automatically update themselves.
 * Minor Releases - This setting toggles whether or not you want the minor WordPress core versions to automatically update themselves.
-* 
+* Development Updates - This setting toggles whether or not you want the bleeding edge version of WordPress to automatically update itself.
+* Plugin Updates - This setting can either automatically update all your plugins, or automatically update any select plugins you want.
+* Theme Updates - This setting can either automatically update all your themes, or automatically update any select themes you want.
