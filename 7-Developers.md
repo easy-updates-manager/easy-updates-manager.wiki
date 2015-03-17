@@ -20,3 +20,15 @@ function unique_prefix_return_mpsum_role( $role ) {
 	return 'developer';	
 }
 ```
+
+## Hide the Plugin
+
+So you've configured the plugin exactly how you want it, and don't want another user to change your settings.
+
+We have created a <a href="http://codex.wordpress.org/Editing_wp-config.php">wp-config</a> constant that you can use to hide the plugin after you are done configuring it.
+
+In your wp-config.php file, simply add:
+
+```php
+define( 'MPSUM_DISABLE_ADMIN', true );
+```
