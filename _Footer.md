@@ -1,1 +1,1 @@
-Easy Updates Manager is a free software that is under the [GNU license](http://www.gnu.org/philosophy/free-sw.html) (you can also view the license in the license.txt).
+Easy Updates Manager is a free software that is under the [GNU license](http://www.gnu.org/philosophy/free-sw.html) (you can also view the license in the [license.txt](https://github.com/easy-updates-manager/easy-updates-manager/blob/trunk/license.txt)).
