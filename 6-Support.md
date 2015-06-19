@@ -7,8 +7,8 @@ To get the best support we suggest that you follow are guidelines below:
 * for other - you can use the [WordPress.org plugin support forum](https://wordpress.org/support/plugin/stops-core-theme-and-plugin-updates)
 
 ***For every support topic you open, please do the following if applicable.***
-* Give a thorough explanation of your problem.
-* If you think it would help, provide a picture or video of the problem.
-* Give any error codes that have to do with them plugin.
+* give a thorough explanation of your problem
+* if you think it would help, provide a picture or video of the problem
+* give any error codes that have to do with the problem
 
 If you do the following above by posting it in the right place with the right information then we can provide better and faster support.
