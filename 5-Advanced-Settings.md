@@ -5,5 +5,11 @@ The exclude feature is set up so that you can configure the plugin to disable or
 
 For example, you are on a client site and you don't want the client to see updates.  You can disable all updates.  However, if a developer/site manager logs in, the plugin's settings are excluded, so that user can see all updates and update the site accordingly.
 
+## Force Update
+coming soon
+
 ## Reset Options
 If you would like to start over and/or clear all the options, you can select this option and it will be like the plugin has just been activated.
+
+
+
