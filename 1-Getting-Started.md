@@ -1,4 +1,4 @@
-* 1.1 Install
+* 1.1 Installing
 * 1.2 Layout
 * 1.3 Dashboard
 * 1.4 General Settings
