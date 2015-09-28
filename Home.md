@@ -1,1 +1,12 @@
-Welcome to the easy-updates-manager wiki!
+### Introduction to the Wiki
+
+Easy Updates Manager is the first in its class, full update managing plugin for WordPress. No other plugin offers full control over all you simple and advanced updates.
+
+In this wiki you will find many resources. There are 3 sections in this wiki that you should be aware of. 
+1. Getting Started
+2. Going Advanced
+3. Troubleshooting and Support
+In all 3 of these sections we go through how to set up Easy Updates Manager and get the most out of using Easy Updates Manager. We hope you find this wiki helpful.
+
+#### Please Note
+Although you may want to disable all your WordPress updates on your website, we (along with WordPress.org) highly suggest that you keep up to date with your plugins, themes, and WordPress core update to avoid potential bugs and stay more secure. If you don't want to update your WordPress install completely then please take the time to at least make sure that you are using safe a secure version of WordPress that does not have any security vulnerabilities.
