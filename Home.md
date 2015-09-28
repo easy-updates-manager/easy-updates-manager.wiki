@@ -8,5 +8,8 @@ In this wiki you will find many resources. There are 3 sections in this wiki tha
 3. Troubleshooting and Support
 In all 3 of these sections we go through how to set up Easy Updates Manager and get the most out of using Easy Updates Manager. We hope you find this wiki helpful.
 
-#### Please Note
+### Please Note
 Although you may want to disable all your WordPress updates on your website, we (along with WordPress.org) highly suggest that you keep up to date with your plugins, themes, and WordPress core update to avoid potential bugs and stay more secure. If you don't want to update your WordPress install completely then please take the time to at least make sure that you are using safe a secure version of WordPress that does not have any security vulnerabilities.
+
+### YouTube Videos
+We also have multiple video tutorials on our [Easy Updates Manager YouTube](https://www.youtube.com/channel/UCGGX_ELs6WyvgJCtUC58uLw/videos) channel that you can watch.
