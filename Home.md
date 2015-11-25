@@ -4,9 +4,9 @@ Easy Updates Manager is the first in its class, full update managing plugin for 
 
 In this wiki you will find many resources. There are 3 sections in this wiki that you should be aware of. 
 
-* 1. Getting Started
-* 2. Going Advanced
-* 3. Troubleshooting and Support
+* 1 [Getting Started](https://github.com/easy-updates-manager/easy-updates-manager/wiki/1-Getting-Started)
+* 2 [Going Advanced](https://github.com/easy-updates-manager/easy-updates-manager/wiki/2-Getting-Advanced)
+* 3 [Troubleshooting and Support](https://github.com/easy-updates-manager/easy-updates-manager/wiki/3-Troubleshooting)
 
 In the sections we are going to go through how to set up Easy Updates Manager and get the most out of using Easy Updates Manager. We hope you find this wiki helpful.
 
