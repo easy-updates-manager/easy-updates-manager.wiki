@@ -3,10 +3,9 @@
 Easy Updates Manager is the first in its class, full update managing plugin for WordPress. No other plugin offers full control over all your updates.
 
 In this wiki you will find many resources. There are 3 sections in this wiki that you should be aware of. 
-1. Getting Started
 
-2. Going Advanced
-
+1. Getting Started <br>
+2. Going Advanced <br>
 3. Troubleshooting and Support
 
 In the sections we are going to go through how to set up Easy Updates Manager and get the most out of using Easy Updates Manager. We hope you find this wiki helpful.
