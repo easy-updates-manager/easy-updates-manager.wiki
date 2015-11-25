@@ -1,4 +1,4 @@
-In this section we are going to have FAQs and support recommendations.
+In this section we have compiled an FAQ plus there are support recommendations.
 
 
 ### Index
