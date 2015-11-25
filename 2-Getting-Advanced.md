@@ -1,4 +1,4 @@
-In this section we are going to be getting advanced by taking about setting configurations and the Advanced tab.
+In this section we are going to be getting advanced by talking about setting configurations and developer features.
 
 ### Index
 
