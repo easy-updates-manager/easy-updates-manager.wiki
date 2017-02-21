@@ -1,6 +1,6 @@
 Easy Updates Manager is a complete WordPress update control center. This plugin is packed full of wonderful features and is ready for you to use.
 
-### But how do you use Easy Updates Manager?
+### But how do I use Easy Updates Manager?
 
 In this wiki you will find all the information you need to get Easy Updates Manager up and running on your WordPress website. 
 
