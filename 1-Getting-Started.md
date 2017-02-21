@@ -1,4 +1,4 @@
-In this section we are going to introduce Easy Updates Manager and cover the basics of getting started with Easy Updates Manager. This section will go through the basics of installing and understanding the layout of Easy Updates Manager.
+If you are new to Easy Updates Manager then this is the best place to start. In this section we are going to go through the installation of Easy Updates Manager and then go through what each setting does.
 
 ### Index
 * 1 Getting Started
