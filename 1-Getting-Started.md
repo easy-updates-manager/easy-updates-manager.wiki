@@ -1,4 +1,4 @@
-If you are new to Easy Updates Manager then this is the best place to start. In this section we are going to go through the installation of Easy Updates Manager and then go through what each setting does.
+If you are new to Easy Updates Manager then this is the best place to start. In this section we are going to go through the installation of Easy Updates Manager and then the general layout of the settings.
 
 ### Index
 * 1 Getting Started
